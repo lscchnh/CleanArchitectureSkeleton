@@ -1,4 +1,4 @@
-<Project Sdk="Aspire.AppHost.Sdk/13.6.5">
+<Project Sdk="Aspire.AppHost.Sdk/17.0.0">
 
   <ItemGroup>
     <ProjectReference Include="..\CleanArchitectureSkeleton.Api\CleanArchitectureSkeleton.Api.csproj" />
@@ -14,6 +14,8 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <AspireUseCliBundle>true</AspireUseCliBundle>
+    <!-- Aspire 17 : AddProject<T> est obsolète (migration vers AddDotnetProject à planifier). -->
+    <NoWarn>$(NoWarn);CS0618</NoWarn>
     <UserSecretsId>2c9069d6-d005-4134-b401-b3c8d76f1ff6</UserSecretsId>
   </PropertyGroup>
 
